@@ -50,3 +50,10 @@ section button{
 section button:hover{
     background-color:#0056b3;
 }
+
+.hero{
+    display: flex;
+    gap:50px;
+    justify-content: center;
+    align-items: center;
+}
