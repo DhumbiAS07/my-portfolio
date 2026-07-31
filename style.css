@@ -54,7 +54,7 @@ section p{
     line-height: 1.8;
 }
 
-section button{
+.hero button{
      background-color: #2563eb;
     color: white;
     padding: 14px 30px;
@@ -67,7 +67,7 @@ section button{
     box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
 }
 
-section button:hover{
+.hero button:hover{
    background-color: #1d4ed8;
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
@@ -131,4 +131,59 @@ section button:hover{
     max-width: 800px;
     margin: auto;
     color: #475569;
+}
+
+.skill-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.skill-card{
+    background-color: white;
+    padding: 30px;
+    width: 200px;
+    border-radius: 15px;
+    border: 2px solid transparent;
+    box-shadow: 0 8px 25px rgba(30, 64, 175, 0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card h3{
+    color: #2563eb;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.skill-card p{
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.skill-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(30, 64, 175, 0.18);
+    border: 2px solid #2563eb;
+}
+
+.skills{
+    text-align: center;
+    padding: 80px 50px;
+}
+
+.skills h2{
+    font-size: 40px;
+    color: #2563eb;
+    margin-bottom: 40px;
+}
+
+.skill-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
 }
