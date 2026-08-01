@@ -1,3 +1,7 @@
+html{
+    scroll-behavior: smooth;
+}
+
 body{
     background: linear-gradient(135deg, #f8fbff, #eaf3ff);
     color: #1e293b;
@@ -260,6 +264,50 @@ section p{
     border-radius: 12px;
     display: block;
     margin-bottom: 20px;
+}
+
+.contact{
+    text-align: center;
+    padding: 80px 50px;
+}
+
+.contact h2{
+    font-size: 40px;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.contact p{
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+.contact-links{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.contact-links a{
+    background: white;
+    padding: 15px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 600;
+    box-shadow: 0 8px 25px rgba(30, 64, 175, 0.10);
+    transition: 0.3s;
+}
+
+.contact-links a:hover{
+    transform: translateY(-5px);
+    background: #2563eb;
+    color: white;
 }
 /* Responsive Design */
 
